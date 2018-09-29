@@ -1,1 +1,1 @@
-* how to add region field to address ?
+ALEKSEON EAV MODULE
