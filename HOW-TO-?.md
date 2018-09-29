@@ -2,10 +2,9 @@
 * country_id field is obligatory
 * create attributes "region" and "region_id"
 * add renderer for region field:
-`
-protected function _getAdditionalFormElementRenderers()
-    {
-        return [
+`protected function _getAdditionalFormElementRenderers()`
+{
+return [
             'region' => $this->getLayout()->createBlock(
                 \Magento\Customer\Block\Adminhtml\Edit\Renderer\Region::class
             )
