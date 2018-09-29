@@ -2,7 +2,7 @@
 * country_id field is obligatory
 * create attributes "region" and "region_id"
 * add renderer for region field:
-`protected function _getAdditionalFormElementRenderers()`
+protected function _getAdditionalFormElementRenderers()
 {
 return [
             'region' => $this->getLayout()->createBlock(
@@ -10,7 +10,7 @@ return [
             )
         ];
     }
-`
+
 * set no display on region_id field:
 `    protected function _addAdditionalFormElementData(AbstractElement $element)
     {
