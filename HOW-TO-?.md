@@ -1,4 +1,4 @@
-## How to add region select depends on country field ?
+## How to add region select updated on country field change ?
 * country_id field is obligatory
 * create attributes "region" and "region_id"
 * add renderer for region field:
