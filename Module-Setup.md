@@ -6,13 +6,13 @@ Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory`
 </pre>
 
 <pre>
-    public function createFullEavStructure(
-        $attributeTableName,
-        $eavEntityTablesPrefix,
-        $entitiesToCreate = null,
-        $entityTableName = null,
-        $entityTableIdField = 'entity_id'
-    )
+function createFullEavStructure(
+    $attributeTableName,
+    $eavEntityTablesPrefix,
+    $entitiesToCreate = null,
+    $entityTableName = null,
+    $entityTableIdField = 'entity_id'
+)
 </pre>
 
 <pre>
