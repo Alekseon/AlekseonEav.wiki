@@ -4,7 +4,7 @@
      `$eavSetup->createFrontendLabelsTable('your_attributes_table_name', 'your_attributes_frontend_labels_table_name');`
 
 
-   then You need to put this name 'your_attributes_frontend_labels_table_name' into attribute resource model:
+   then You need to put this name 'your_attributes_frontend_labels_table_name' into your attribute resource model:
 
 
      `protected $attributeFrontendLabelsTable = 'your_attributes_frontend_labels_table_name';`
