@@ -2,8 +2,10 @@
 
 This module can be extended to create module with eav structure.
 
+<div style="border:solid;1p;red">
 ### AlekseonEavSandbox is a module created to present and test functionalities of Alekseon Eav module
 [https://github.com/Alekseon/AlekseonEavSandbox](https://github.com/Alekseon/AlekseonEavSandbox)
+</div>
 
 ### Supported types of attributes:
 - boolean (yes/no)
