@@ -19,15 +19,16 @@ $attributeTableName
     )`
 
 <pre>
-`function createOptionTables(
+function createOptionTables(
      $attributeTableName, 
      $optionsTableName
-  )`
+  )
 </pre>
 
 But, You can also run all of this functions just by calling one method:
 
-`function createFrontendLabelsTable($attributeTableName, $attributeFrontendLabelsTableName)
+<pre>
+function createFrontendLabelsTable($attributeTableName, $attributeFrontendLabelsTableName)
 
     public function createFullEavStructure(
         $attributeTableName,
@@ -35,4 +36,5 @@ But, You can also run all of this functions just by calling one method:
         $entitiesToCreate = null,
         $entityTableName = null,
         $entityTableIdField = 'entity_id'
-    )`
+    )
+</pre>
