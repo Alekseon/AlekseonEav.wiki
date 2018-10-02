@@ -8,3 +8,7 @@
 
 
      `protected $attributeFrontendLabelsTable = 'your_attributes_frontend_labels_table_name';`
+
+* change construct of Your Attribute\Grid class
+Add Attribute\CollectionFactory as contruct parameter and transfer it to parent (Alekseon\AlekseonEav\Block\Adminhtml\Attribute\Grid)
+You can remove method _prepareCollection() method.
