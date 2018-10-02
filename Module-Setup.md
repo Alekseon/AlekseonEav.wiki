@@ -18,11 +18,12 @@ $attributeTableName
         $entityTableIdField = 'entity_id'
     )`
 
-
+<pre>
 `function createOptionTables(
      $attributeTableName, 
      $optionsTableName
   )`
+</pre>
 
 But, You can also run all of this functions just by calling one method:
 
