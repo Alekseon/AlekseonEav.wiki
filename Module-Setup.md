@@ -16,9 +16,9 @@ $attributeTableName
     )`
 
 `function createOptionTables(
-$attributeTableName, 
-$optionsTableName
-)`
+    $attributeTableName, 
+    $optionsTableName
+ )`
 
 
 `function createFrontendLabelsTable($attributeTableName, $attributeFrontendLabelsTableName)
