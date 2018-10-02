@@ -15,6 +15,7 @@ $attributeTableName
         $entityTableIdField = 'entity_id'
     )`
 
+
 `function createOptionTables(
     $attributeTableName, 
     $optionsTableName
