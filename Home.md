@@ -1,6 +1,6 @@
-ALEKSEON EAV MODULE
+### ALEKSEON EAV MODULE
 
-This modele can be extended to create module with eav structure.
+This module can be extended to create module with eav structure.
 
 # Supported types of attributes:
 - boolean (yes/no)
