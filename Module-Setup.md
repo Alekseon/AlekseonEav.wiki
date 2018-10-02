@@ -1,24 +1,24 @@
 ## Creating Eav important tables
 
 In Your setup You can use class:
-Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory
+`Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory`
 
-function createEavAttributeTable(
+`function createEavAttributeTable(
 $attributeTableName
-)
+)`
 
-function createEavEntitiesTables(
+`function createEavEntitiesTables(
         $attributeTableName,
         $eavEntityTablesPrefix,
         $entitiesToCreate = null,
         $entityTableName = null,
         $entityTableIdField = 'entity_id'
-    )
+    )`
 
-function createOptionTables(
+`function createOptionTables(
 $attributeTableName, 
 $optionsTableName
-)
+)`
 
 
 `function createFrontendLabelsTable($attributeTableName, $attributeFrontendLabelsTableName)
