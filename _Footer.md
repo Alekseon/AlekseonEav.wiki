@@ -1,1 +1,2 @@
-Created by Alekseon sp. z.o.o.
+Created by Alekseon
+[alekseon.com](https://alekseon.com/en/)
