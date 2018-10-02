@@ -3,9 +3,11 @@
 In Your setup You can use class:
 `Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory`
 
+
 `function createEavAttributeTable(
 $attributeTableName
 )`
+
 
 `function createEavEntitiesTables(
         $attributeTableName,
