@@ -5,7 +5,7 @@ In Your setup You can use class:
 Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory`
 </pre>
 
-</pre>
+<pre>
 function createEavAttributeTable(
 $attributeTableName
 )
