@@ -19,10 +19,11 @@ $attributeTableName
 
 
 `function createOptionTables(
-    $attributeTableName, 
-    $optionsTableName
- )`
+     $attributeTableName, 
+     $optionsTableName
+  )`
 
+But, You can also run all of this functions just by calling one method:
 
 `function createFrontendLabelsTable($attributeTableName, $attributeFrontendLabelsTableName)
 
