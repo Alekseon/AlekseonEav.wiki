@@ -7,7 +7,7 @@ Alekseon\AlekseonEav\Setup\EavSchemaSetupFactory`
 
 <pre>
 function createEavAttributeTable(
-$attributeTableName
+   $attributeTableName
 )
 </pre>
 
