@@ -1,2 +1,1 @@
-Created by Alekseon
-[alekseon.com](https://alekseon.com/en/)
+Created by [Alekseon](https://alekseon.com/en/)
