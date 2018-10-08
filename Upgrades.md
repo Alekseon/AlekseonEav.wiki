@@ -1,4 +1,4 @@
-## 1.0.2 - 1.0.3
+## 100.0.4 - 100.0.5
 * If Your module has his own eav structure in databse, then You need to add new table for frontend labels:
 
      `$eavSetup->createFrontendLabelsTable('your_attributes_table_name', 'your_attributes_frontend_labels_table_name');`
